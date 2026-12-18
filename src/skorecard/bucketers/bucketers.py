@@ -619,6 +619,11 @@ class DecisionTreeBucketer(BaseBucketer):
         """
         return "numerical"
 
+    def fit(self, X, y=None):
+        """Fit the buckets and retain each fitted tree for decision-path inspection."""
+        self.trees_ = {}
+        return super().fit(X, y)
+
     def _get_feature_splits(self, feature, X, y, X_unfiltered=None):
         """
         Finds the splits for a single feature.
@@ -664,6 +669,8 @@ class DecisionTreeBucketer(BaseBucketer):
                 **dt_kwargs,
             )
             binner.fit(X.values.reshape(-1, 1), y)
+
+            self.trees_[feature] = binner.tree_
 
             # Extract fitted boundaries
             splits = np.unique(binner.tree_.threshold[binner.tree_.feature != _tree.TREE_UNDEFINED])

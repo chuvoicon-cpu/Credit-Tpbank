@@ -1,0 +1,208 @@
+import type { ChapterMeta } from "../types/lab";
+
+export const CHAPTERS: ChapterMeta[] = [
+  {
+    id: "ch01",
+    number: "01",
+    phase: "I. Nền tảng & Dữ liệu",
+    title: "Tổng quan hệ thống & Nghiệp vụ Tín dụng",
+    shortTitle: "Tổng quan hệ thống",
+    subtitle: "Kiến trúc repo, luồng dữ liệu đầu cuối, Credit Risk, Default, PD và Credit Score.",
+    sections: [
+      { id: "ch01-pedagogy", label: "Chuỗi giảng 12 bước" },
+      { id: "ch01-arch", label: "Sơ đồ kiến trúc tương tác" },
+      { id: "ch01-concepts", label: "Credit Risk, Default, PD & Score" },
+    ],
+  },
+  {
+    id: "ch02",
+    number: "02",
+    phase: "I. Nền tảng & Dữ liệu",
+    title: "Data Understanding — Khám phá FICO HELOC",
+    shortTitle: "Data Understanding",
+    subtitle: "22 biến bureau, Good/Bad histogram & boxplot, tương quan và mã đặc biệt -7/-8/-9.",
+    sections: [
+      { id: "ch02-pedagogy", label: "Chuỗi giảng 12 bước" },
+      { id: "ch02-compare", label: "So sánh hai hồ sơ" },
+      { id: "ch02-dict", label: "Data Dictionary (22 biến)" },
+      { id: "ch02-dist", label: "Phân phối Good/Bad & Boxplot" },
+      { id: "ch02-corr", label: "Heatmap Tương quan & Mã -7/-8/-9" },
+    ],
+  },
+  {
+    id: "ch03",
+    number: "03",
+    phase: "I. Nền tảng & Dữ liệu",
+    title: "Data Processing & DuckDB SQL Analytics",
+    shortTitle: "Data Processing & SQL",
+    subtitle: "Kiểm toán chất lượng, chia tầng 60/20/20, chống Data Leakage và 5 truy vấn DuckDB SQL.",
+    sections: [
+      { id: "ch03-pedagogy", label: "Chuỗi giảng 12 bước" },
+      { id: "ch03-leakage-sim", label: "Rò rỉ dữ liệu và tỷ lệ có trọng số" },
+      { id: "ch03-audit", label: "Data Quality Audit & Split 60/20/20" },
+      { id: "ch03-before-after", label: "Bảng dữ liệu Trước & Sau xử lý" },
+      { id: "ch03-sql", label: "Trực quan hóa 5 truy vấn DuckDB SQL" },
+    ],
+  },
+  {
+    id: "ch04",
+    number: "04",
+    phase: "II. Thống kê & Binning",
+    title: "Toán học & Thống kê cho Rủi ro Tín dụng",
+    shortTitle: "Toán học & Thống kê",
+    subtitle: "Mean/Median/SD, Mann-Whitney U, Rank-Biserial, KS Test, BH-FDR, Bootstrap, VIF & DeLong.",
+    sections: [
+      { id: "ch04-pedagogy", label: "Chuỗi giảng 12 bước" },
+      { id: "ch04-toy-calc", label: "Tính tay trên dữ liệu nhỏ (Toy)" },
+      { id: "ch04-real-ht", label: "Kiểm định giả thuyết FICO HELOC" },
+    ],
+  },
+  {
+    id: "ch05",
+    number: "05",
+    phase: "II. Thống kê & Binning",
+    title: "Binning — Chia giỏ & Ràng buộc Đơn điệu",
+    shortTitle: "Binning & Monotonic",
+    subtitle: "Equal Width/Freq, Decision Tree Gini/Entropy/Gain, Optimal Binning CP-SAT 2 giai đoạn.",
+    sections: [
+      { id: "ch05-pedagogy", label: "Chuỗi giảng 12 bước" },
+      { id: "ch05-tree-growth", label: "Chia cây & Tính tay Gini/WoE" },
+      { id: "ch05-visualizer", label: "Algorithm Visualizer: Binning từng bước" },
+      { id: "ch05-row-trace", label: "Theo dõi hồ sơ Raw → WoE" },
+    ],
+  },
+  {
+    id: "ch06",
+    number: "06",
+    phase: "II. Thống kê & Binning",
+    title: "WoE, Information Value & Feature Selection",
+    shortTitle: "WoE, IV & Chọn biến",
+    subtitle: "Raw → Bucket → WoE, làm mượt Laplace, 2 quy ước dấu WoE, lọc IV/Corr & Suppressor Pruning.",
+    sections: [
+      { id: "ch06-pedagogy", label: "Chuỗi giảng 12 bước" },
+      { id: "ch06-visualizer", label: "Algorithm Visualizer: WoE & IV" },
+      { id: "ch06-selection", label: "Bảng chọn/loại 22 biến & Suppressors" },
+    ],
+  },
+  {
+    id: "ch07",
+    number: "07",
+    phase: "III. Mô hình & Đánh giá",
+    title: "Machine Learning Playground (6 Mô hình Thực tế)",
+    shortTitle: "ML Playground (6 Models)",
+    subtitle: "Newton-Raphson IRLS (2D/3D), L1/L2 & L-BFGS-B Non-Negative, XGBoost & LightGBM Boosting.",
+    sections: [
+      { id: "ch07-pedagogy", label: "Chuỗi giảng 12 bước" },
+      { id: "ch07-nr", label: "Newton-Raphson MLE & 3D Loss Surface" },
+      { id: "ch07-reg", label: "L1/L2 Regularization & Non-Negative β≥0" },
+      { id: "ch07-gbdt", label: "XGBoost / LightGBM & Optuna 5-Fold CV" },
+    ],
+  },
+  {
+    id: "ch08",
+    number: "08",
+    phase: "III. Mô hình & Đánh giá",
+    title: "Benchmark, Đánh giá & Kiểm định Thống kê",
+    shortTitle: "Benchmark & Evaluation",
+    subtitle: "Threshold Slider, Confusion Matrix, ROC/AUC/Gini/KS, PR/AP, Learning Curve & DeLong.",
+    sections: [
+      { id: "ch08-pedagogy", label: "Chuỗi giảng 12 bước" },
+      { id: "ch08-threshold", label: "Kéo Threshold & Confusion Matrix" },
+      { id: "ch08-pairwise-auc", label: "Đếm cặp để tính AUC" },
+      { id: "ch08-benchmark", label: "Benchmark 6 mô hình & DeLong/Bootstrap" },
+      { id: "ch08-curves", label: "ROC, Learning Curve & 5×2 CV" },
+    ],
+  },
+  {
+    id: "ch09",
+    number: "09",
+    phase: "IV. Scorecard, XAI & Quản trị",
+    title: "Credit Scorecard — Thang điểm PDO & Chấm điểm Khách hàng",
+    shortTitle: "Credit Scorecard",
+    subtitle: "WoE → Log-Odds → PD → PDO Score (Factor, Offset), sai số làm tròn & Live Scoring Lab.",
+    sections: [
+      { id: "ch09-pedagogy", label: "Chuỗi giảng 12 bước" },
+      { id: "ch09-lab", label: "Phòng Lab Chấm điểm Khách hàng Trực tiếp" },
+      { id: "ch09-table", label: "Bảng Điểm PDO Toàn bộ 13 Biến" },
+    ],
+  },
+  {
+    id: "ch10",
+    number: "10",
+    phase: "IV. Scorecard, XAI & Quản trị",
+    title: "Calibration, Prior Shift & Credit Decisioning",
+    shortTitle: "Calibration & Policy",
+    subtitle: "Platt/Isotonic, King-Zeng Prior Shift, EL/EP, Cutoff Optimization & 3D Profit Surface.",
+    sections: [
+      { id: "ch10-pedagogy", label: "Chuỗi giảng 12 bước" },
+      { id: "ch10-cal", label: "Platt vs Isotonic & Murphy Brier" },
+      { id: "ch10-sim", label: "Mô phỏng Chính sách & 3D Profit Surface" },
+      { id: "ch10-grades", label: "Phân hạng A–E (Wilson CI) & Policy Rules" },
+    ],
+  },
+  {
+    id: "ch11",
+    number: "11",
+    phase: "IV. Scorecard, XAI & Quản trị",
+    title: "Explainable AI (SHAP, PDP/ICE & Reason Codes)",
+    shortTitle: "Explainable AI",
+    subtitle: "Linear/Tree SHAP Additivity (~1e-16), Beeswarm, tách biệt PDP/ICE & hồ sơ khách hàng.",
+    sections: [
+      { id: "ch11-pedagogy", label: "Chuỗi giảng 12 bước" },
+      { id: "ch11-global", label: "SHAP Additivity & Beeswarm Global" },
+      { id: "ch11-pdp", label: "PDP & ICE: Champion vs Challenger" },
+      { id: "ch11-local", label: "Giải trình 4 Hồ sơ Mẫu (Khớp Cutoff 640)" },
+    ],
+  },
+  {
+    id: "ch12",
+    number: "12",
+    phase: "IV. Scorecard, XAI & Quản trị",
+    title: "Model Risk, Governance & Giới hạn Trung thực",
+    shortTitle: "Model Risk & Governance",
+    subtitle: "PSI & Shock Simulator, Thin-File (-9), 5 Quality Gates, Audit Sai lệch & Phi-Basel.",
+    sections: [
+      { id: "ch12-pedagogy", label: "Chuỗi giảng 12 bước" },
+      { id: "ch12-psi", label: "Mô phỏng PSI & Feature Sensitivity Shock" },
+      { id: "ch12-thin", label: "Thin-File (-9) & Fairness Scope" },
+      { id: "ch12-audit", label: "5 Quality Gates & Kiểm toán Sai lệch Repo" },
+    ],
+  },
+  {
+    id: "ch13",
+    number: "13",
+    phase: "IV. Scorecard, XAI & Quản trị",
+    title: "Luyện Phỏng vấn Data Scientist Ngân hàng",
+    shortTitle: "Interview Prep",
+    subtitle: "Ngân hàng câu hỏi từ cơ bản đến MRM, bài tập tính tay, quiz tương tác & bảo vệ project.",
+    sections: [
+      { id: "ch13-teachback", label: "Bản đồ Giảng dạy 7 phần" },
+      { id: "ch13-handcalc", label: "Luyện Tính tay Bước-theo-Bước" },
+      { id: "ch13-quiz", label: "Quiz Tương tác (Có Giải thích)" },
+      { id: "ch13-qa", label: "Ngân hàng Phỏng vấn & Bảo vệ Project" },
+    ],
+  },
+];
+
+export interface SearchEntry {
+  title: string;
+  chapterId: string;
+  tags: string;
+  summary: string;
+}
+
+export const KNOWLEDGE_SEARCH_INDEX: SearchEntry[] = [
+  { title: "Expected Loss (EL) & Break-even PD*", chapterId: "ch01", tags: "EL EP EAD LGD margin breakeven 21.05%", summary: "EL = PD × LGD × EAD; PD* = m / (m + LGD) = 21.05%." },
+  { title: "Mã đặc biệt -9, -8, -7 & Thin-File", chapterId: "ch02", tags: "-9 -8 -7 sentinel thin-file MaxDelq 9", summary: "557 dòng toàn -9, -8 NoUsableTrades, -7 ConditionNotMet, MaxDelq=9 là unknown." },
+  { title: "Anti-Leakage 60/20/20 & DuckDB SQL", chapterId: "ch03", tags: "leakage split train val test duckdb sql window weighted", summary: "EDA/binning/Optuna chỉ chạy trên Train; weighted rate tránh unweighted cell bias." },
+  { title: "Mann-Whitney U, Rank-Biserial, KS, BH-FDR & DeLong", chapterId: "ch04", tags: "mann whitney rank biserial ks fdr vif delong bootstrap", summary: "Kiểm định phi tham số cho dữ liệu lệch, kiểm soát đa kiểm định và VIF." },
+  { title: "Binning 2 Giai đoạn (Decision Tree → Optimal CP-SAT)", chapterId: "ch05", tags: "gini entropy information gain optimal binning monotonic", summary: "Pre-bucket <=25 giỏ rồi gộp CP-SAT <=6 giỏ đảm bảo đơn điệu." },
+  { title: "WoE, IV, Hai Quy ước Dấu & Suppressor Pruning", chapterId: "ch06", tags: "woe iv laplace smoothing suppressor vif l-bfgs-b", summary: "ln(p_b/p_g) vs ln(p_g/p_b); 13 biến giữ lại, 3 biến suppressor bị tỉa." },
+  { title: "Newton-Raphson IRLS, L1/L2, L-BFGS-B & GBDT", chapterId: "ch07", tags: "sigmoid mle gradient hessian irls l1 l2 xgboost lightgbm optuna", summary: "Hội tụ bậc hai MLE và so sánh 6 mô hình Champion-Challenger." },
+  { title: "ROC-AUC, Gini, KS, AP vs PR-Trapz & Paired DeLong", chapterId: "ch08", tags: "confusion matrix roc auc gini ks average precision delong p>0.36", summary: "Cả 5 so sánh DeLong với Champion có p > 0.36. Chưa đủ bằng chứng về khác biệt AUC và chưa thể kết luận tương đương." },
+  { title: "Thang điểm PDO (Factor, Offset) & Reason Codes", chapterId: "ch09", tags: "pdo 20 600 factor offset score rounding reason codes", summary: "Score = Offset + Factor*ln((1-PD)/PD); sai số làm tròn max 2.90 pts trên Test." },
+  { title: "Platt, Isotonic, King-Zeng Prior Shift & Cutoff 640", chapterId: "ch10", tags: "platt isotonic murphy brier prior correction 5% cutoff 640", summary: "Raw WoE Logit tự hiệu chuẩn tốt nhất; prior 50%→5% đẩy approval 18.8%→87.8%." },
+  { title: "SHAP Additivity (~1e-16) & Champion vs Challenger PDP/ICE", chapterId: "ch11", tags: "shap linear tree additivity pdp ice waterfall beeswarm", summary: "Kiểm chứng sigmoid(base + sum(SHAP)) == PD chính xác tới 2.22e-16." },
+  { title: "PSI, Feature Sensitivity, Thin-File & Audit Sai lệch", chapterId: "ch12", tags: "psi drift shock thin-file 0.5159 quality gates basel audit", summary: "Nhóm -9 đạt AUC 0.5159 (cần Alternative Data); không tuyên bố Basel/IFRS 9." },
+  { title: "Phỏng vấn Data Scientist Ngân hàng & Bài tập Tính tay", chapterId: "ch13", tags: "interview quiz hand calculation defense mrm", summary: "Câu hỏi phỏng vấn từ cơ bản đến Senior/MRM kèm lời giải chuẩn." },
+];
