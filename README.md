@@ -26,6 +26,40 @@ Full scientific analysis & business implications: **[reports/credit_risk_researc
 
 ---
 
+## Interactive Learning Lab (Website Học tập & Trực quan hóa 13 Chương)
+
+Repository tích hợp sẵn website **Credit Risk Scorecard Interactive Learning Lab** (FastAPI + React 19 + TypeScript + KaTeX + Plotly + Three.js), trực quan hóa từng bước thuật toán và số liệu thực nghiệm trên FICO HELOC. Xem chi tiết kiến trúc tại **[learning_lab/README.md](learning_lab/README.md)**.
+
+### Cách chạy Website (Quick Start)
+
+Yêu cầu máy đã cài [uv](https://docs.astral.sh/uv/) (Python `3.11`–`3.13`) và **Node.js 18+ / npm**:
+
+```bash
+# 1. Clone repo (nếu tải về máy mới)
+git clone https://github.com/chuvoicon-cpu/Credit-Tpbank.git
+cd Credit-Tpbank
+
+# 2. Cài đặt môi trường Python (bao gồm FastAPI/Uvicorn cho web)
+uv sync --python 3.13 --extra dev --extra web
+
+# 3. Cài đặt & build giao diện Frontend (chạy 1 lần hoặc sau khi sửa UI)
+cd learning_lab/frontend
+npm install
+npm run build
+cd ../..
+
+# 4. Khởi chạy Website (tự động build cache ở lần chạy đầu tiên)
+uv run uvicorn learning_lab.backend.app:app --host 127.0.0.1 --port 8000
+```
+
+Mở trình duyệt tại **`http://127.0.0.1:8000/`** (có thể mở thẳng từng chương bằng `/?ch=ch01` đến `/?ch=ch13`).
+
+> **Chế độ Dev (Hot Reload khi chỉnh sửa code):**
+> - Terminal 1 (Backend API): `uv run uvicorn learning_lab.backend.app:app --reload --port 8000`
+> - Terminal 2 (Frontend Vite): `cd learning_lab/frontend && npm run dev` → mở `http://127.0.0.1:5173`
+
+---
+
 ## First-Principles Mathematical Reference Implementations
 
 To demonstrate deep mathematical understanding beyond calling library APIs, [`src/credit_scorecard/math_reference.py`](src/credit_scorecard/math_reference.py) implements 11 core credit risk methods from scratch in NumPy/SciPy and verifies equivalence against `scikit-learn` and `statsmodels` in [`tests/test_math_reference.py`](tests/test_math_reference.py):
